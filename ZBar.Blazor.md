@@ -9,7 +9,7 @@
 
 | public type | description |
 | --- | --- |
-| enum [BarcodeType](./ZBar.Blazor.Config/BarcodeType.md) | The different barcode types supported by the library |
+| enum [BarcodeType](./BarcodeType) | The different barcode types supported by the library |
 | enum [CameraViewType](./ZBar.Blazor.Config/CameraViewType.md) | Options for viewing the video source of [ZBarCamera](./ZBar.Blazor.Components/ZBarCamera.md) |
 | enum [ImageViewType](./ZBar.Blazor.Config/ImageViewType.md) | Options for viewing the image source of [ZBarImage](./ZBar.Blazor.Components/ZBarImage.md) |
 
