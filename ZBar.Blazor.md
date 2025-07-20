@@ -1,11 +1,11 @@
-## ZBar.Blazor.Components namespace
+## ZBar.Blazor.Components
 
 | public type | description |
 | --- | --- |
 | [component] class [ZBarCamera](./ZBar.Blazor.Components/ZBarCamera.md) | Provides functionality to scan barcode information from the feed of any video devices accessible to the system |
 | [component] class [ZBarImage](./ZBar.Blazor.Components/ZBarImage.md) | Provides functionality to scan barcode information from still images |
 
-## ZBar.Blazor.Config namespace
+## ZBar.Blazor.Config
 
 | public type | description |
 | --- | --- |
@@ -13,7 +13,7 @@
 | enum [CameraViewType](./ZBar.Blazor.Config/CameraViewType.md) | Options for viewing the video source of [ZBarCamera](./ZBar.Blazor.Components/ZBarCamera.md) |
 | enum [ImageViewType](./ZBar.Blazor.Config/ImageViewType.md) | Options for viewing the image source of [ZBarImage](./ZBar.Blazor.Components/ZBarImage.md) |
 
-## ZBar.Blazor.Dtos namespace
+## ZBar.Blazor.Dtos
 
 | public type | description |
 | --- | --- |
